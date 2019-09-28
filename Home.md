@@ -26,5 +26,5 @@ Currently, consider using Multilayer Perceptron to train the module. May change 
 * Learn more about different types of DDoS, most suitable training params and detecting algorithms could be different
 * Train module for each type of attack
 * If possible, train a module to distinguish types of attack
-* Report and other paperwork
+* Report, demo, paperwork
 * etc
