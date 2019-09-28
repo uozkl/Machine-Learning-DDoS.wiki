@@ -1,5 +1,6 @@
-## Project description
-Detect DDoS attack traffic using a machine learning method.
+## Features
+Detect DDoS attack traffic using a machine learning method.<br>
+Giving network traffic of a period and tells whether the remote host is committing DDoS attack.
 
 ## Repo data structure
 Machine-Learning-DDoS<br>
@@ -16,7 +17,7 @@ In Github, only first 200k records of each type of attack were uploaded. Rest of
 In the dataset, the following types of DDoS were provided.<br>
 DNS, LDAP, MSSQL, NetBIOS, NTP, PortMap, SNMP, SSDP, SYN, TFTP, UDP, UDP-Lag
 
-## Training method
+## Training method(Techniques)
 Currently, consider using Multilayer Perceptron to train the module. May change to or add other methods in future work.
 
 ## TODOs
