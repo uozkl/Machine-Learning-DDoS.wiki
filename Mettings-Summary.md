@@ -29,8 +29,8 @@ CIC meter works on UNIX. It read network flow and generate additional features, 
 Process pipeline:<br><br>
 **Preprocessing** 
 - Get pcap and use CIC meter to generate net flow
-- Remove unused features in the csv and keep the raw features
+- Remove unused features in the CSV and keep the raw features
 - Optimize the type of numerical value to reduce the size of the data
-- Create a Python function to generate feature generations
+- Create a Python function for feature generations
 
 Get more normal traffic data
