@@ -25,8 +25,6 @@ For each of the features below, two versions need to be developed:<br>
 - Total bytes used in headers in the forward direction in the window
 - Total bytes used in headers in the backward direction in the window
 - Number of flows in the window with FIN flag
-- Number of flows in the window with RST flag
-- Number of flows in the window with FIN flag
 - Number of flows in the window with SYN flag
 - Number of flows in the window with RST flag
 - Number of flows in the window with PUSH flag
