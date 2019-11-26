@@ -1,1 +1,1 @@
-The home wiki page of the projcet
+The home wiki page of the project.
